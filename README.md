@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <strong>Arus! Download Manager</strong> is a fast, clean, native download manager for Windows (64-bit) combining dynamic multi-segment HTTP/HTTPS acceleration, native cloud decryption, a 65+ platform video/audio &amp; carousel downloader, offline FFmpeg creator tools, zero-data local Wi-Fi QR phone transfers, BitTorrent/Magnet support, and official <strong>Chromium</strong> &amp; <strong>Firefox</strong> browser extensions in one self-contained offline package.
+  <strong>Arus! Download Manager</strong> is a fast, clean, native download manager for Windows (64-bit) combining dynamic multi-segment HTTP/HTTPS acceleration, native cloud decryption, a 65+ platform video, Story &amp; live-stream downloader, offline FFmpeg &amp; target-size creator tools, two-way local Wi-Fi QR phone transfers (<code>PC ⇄ Phone</code>), BitTorrent/Magnet support, and official <strong>Chromium</strong> &amp; <strong>Firefox</strong> browser extensions in one self-contained offline package.
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 ## Interface Preview
 
-Supports crisp **Light** and **Dark** themes, built-in **English** and **Indonesian** localization synced automatically with the browser extension, and an interactive quick-reference Feature Guide (`F1`).
+Supports crisp **Light** and **Dark** themes, built-in **English** and **Indonesian** localization synced automatically with the browser extension, automatic window size & placement memory, and an interactive quick-reference Feature Guide (`F1`).
 
 ### Light Mode
 <p align="center">
@@ -46,36 +46,41 @@ Supports crisp **Light** and **Dark** themes, built-in **English** and **Indones
 | **Dynamic 16-Segment Acceleration** | Splits HTTP/HTTPS downloads into up to 16 parallel connections with *dynamic work-stealing* (early-finishing segments automatically bisect the largest remaining chunk) and a live transfer speed graph. |
 | **Multi-Mirror Booster** | Pulls a single large file simultaneously across multiple backup mirror URLs with `Content-Range` size verification and automatic per-segment failover if any mirror throttles or fails. |
 | **Native MEGA.nz & Smart Cloud Resolver** | Built-in multi-segment `AES-128-CTR` decryption for public **MEGA.nz** files and folders, plus automatic direct-binary extraction for **Google Drive** (including >100 MB files), **MediaFire**, **OneDrive (`1drv.ms`)**, **WeTransfer (`we.tl`)**, **Dropbox**, **Pixeldrain**, **GoFile**, **Buzzheavier**, **KrakenFiles**, **Workupload**, **Internet Archive**, **Hugging Face**, **GitHub Releases**, **SourceForge**, **Wikimedia**, and **arXiv**. |
-| **Stall Recovery & Expired Link Refresh** | Detects stalled sockets, auto-resumes upon Wi-Fi/ISP reconnection, prevents Windows from sleeping during active transfers, and lets you refresh expired temporary links (`HTTP 403` / `410`) without restarting from 0%. |
-| **1-Click Bandwidth Saver (`🐢 Saver`)** | Instant speed-cap toggle accessible directly inside active **progress windows**, the main status bar, and the System Tray to keep video calls and online gaming lag-free, paired with an optional **Daily Data Cap (GB/day)**. |
+| **Auto-Heal Expired Links (`403` / `410`)** | When resuming an expired signed download link, simply click download again on the source webpage—Arus! automatically matches your partial `.aruspart` file and seamlessly resumes from the exact byte offset without restarting from 0%. |
+| **Crash-Safe Power-Loss Resume** | Flushes OS disk write buffers (`FlushFileBuffers`) on pause/shutdown and rewinds segment tails by `64 KB` after an unexpected power outage or BSOD to eliminate zero-filled byte corruption, paired with auto-resume on Wi-Fi/ISP reconnection. |
+| **1-Click Bandwidth Saver & Battery Prompt** | Instant speed-cap toggle (`🐢 Saver`) inside progress windows, the status bar, and the System Tray to keep video calls and gaming lag-free—plus an optional **Daily Data Cap (GB/day)** and a gentle, non-intrusive toast suggestion on unplugged laptops at `≤ 20%` battery. |
 | **BitTorrent, Magnet & Selective File Picker** | Full `.torrent` and `magnet:?` client with **per-file selection before downloading**, live DHT/peer metadata resolution, configurable seed duration/upload limits, and System / `HTTP` / `SOCKS5` proxy support secured via Windows DPAPI. |
 
-### 2. 65+ Video, Audio & Social Gallery Downloader + Creator Tools
+### 2. 65+ Video, Stories, Live Streams & Offline Creator Tools
 
 | Capability | Description |
 |---|---|
-| **65+ Social, Video & Creator Platforms** | Download up to 4K videos, playlists, audio tracks, and uncompressed original-resolution photo/video carousels from **YouTube**, **TikTok** (videos & `/photo/` slideshows), **Instagram** (Reels, mixed video+photo Carousels, Stories), **X/Twitter**, **Facebook**, **Threads**, **Pinterest**, **Telegram**, **Reddit**, **LinkedIn**, **Bluesky**, **Snapchat**, **Tumblr**, **Bilibili**, **Vimeo**, **Twitch**, **Kick**, **Pixiv**, **DeviantArt**, **ArtStation**, **Behance**, **Dribbble**, **SoundCloud**, **Bandcamp**, **Suno**, **Udio**, **Civitai**, and dozens more. |
+| **65+ Social, Video & Creator Platforms** | Download up to 4K videos, playlists, audio tracks, and uncompressed original-resolution photo/video carousels from **YouTube**, **TikTok**, **Instagram**, **X/Twitter**, **Facebook**, **Threads**, **Pinterest**, **Telegram**, **Reddit**, **LinkedIn**, **Bluesky**, **Snapchat**, **Tumblr**, **Bilibili**, **Vimeo**, **Twitch**, **Kick**, **Pixiv**, **DeviantArt**, **ArtStation**, **Behance**, **Dribbble**, **SoundCloud**, **Bandcamp**, **Suno**, **Udio**, **Civitai**, and dozens more. |
+| **6-Platform Story & Status Downloader** | Save photos and videos directly from **WhatsApp Web Status** (via local chunked blob streaming), **Instagram Stories & Highlights**, **Facebook Stories**, **Telegram Stories**, **TikTok Photo Mode (`/photo/`)**, and **Snapchat Public Stories**. |
+| **Live Stream Recorder (`🔴 LIVE → MP4`)** | Record ongoing **YouTube**, **Twitch**, **TikTok**, and HLS live broadcasts into crash-resistant MPEG-TS segments with a **"⏹ Stop & Save MP4"** button that losslessly remuxes your capture into a ready-to-play `.mp4`. |
+| **Offline Target-Size File Compressor (MB)** | Right-click completed images, scanned PDFs, videos, or audio to shrink them to an exact target size (`< 2 MB`, `< 8 MB`, `< 10 MB`, `< 25 MB`, or custom MB) for government/campus portals, email attachments, or Discord—**100% offline** while keeping originals intact. |
 | **Editor-Ready H.264 & Lossless Subtitle Muxing** | On-demand right-click conversion to **Editor-Ready MP4 H.264** (`yuv420p` + AAC for smooth timelines in Premiere Pro, DaVinci Resolve, & CapCut), **Compact WhatsApp MP4**, **320 kbps MP3** (with embedded cover art & ID3 tags), **Animated GIF**, and sub-second lossless **`.srt` / `.vtt` soft-subtitle embedding**. |
 | **On-Demand Carousel-to-PDF Merger** | Combine downloaded educational or manga carousel images into a single aspect-ratio-preserving `.pdf` on demand—strictly manual so normal image downloads stay fast and untouched. |
 | **HLS/DASH Stream Muxer & Clip Trimmer** | Automatically downloads and muxes segmented `.m3u8` / `.mpd` video manifests into clean playable `.mp4` files, or trims exact timestamp ranges (`mm:ss`–`mm:ss`) and **YouTube Chapters** prior to download. |
 
-### 3. Local Wi-Fi Phone Share, File Management & Automation
+### 3. Two-Way Wi-Fi Phone Transfer, Smart File Management & Automation
 
 | Capability | Description |
 |---|---|
-| **Send to Phone via Local Wi-Fi QR** | Transfer completed files directly to Android or iOS over your local Wi-Fi network by scanning a crisp built-in vector QR code—**zero mobile data usage, zero cloud upload, and 100% original uncompressed quality**. |
-| **Instant Copy File (`Ctrl+C`)** | Copies the actual file onto the Windows Clipboard straight from the completion dialog or download table so you can paste (`Ctrl+V`) directly into WhatsApp Desktop, Telegram, Discord, Word, or Figma without opening File Explorer. |
-| **Unified Batch Progress Window** | Multi-slide carousels and grouped downloads run cleanly inside a single consolidated progress window with combined speed charts and Windows Taskbar progress—zero pop-up spam. |
-| **Page Link & Repository Grabber (`Ctrl+G`)** | Scans any webpage, public **MEGA.nz** folder, **GitHub Release**, **Hugging Face** model/dataset repo, or **Archive.org** item to filter and batch-download multiple files at once. |
-| **Archive Extractor, Disk Relocation & Tidy List** | 1-click extraction for `.zip`, `.rar`, `.7z`, and `.tar.gz` archives, cross-volume `.aruspart` relocation when a target drive runs out of space, and 1-click cleanup of moved/deleted history entries. |
+| **Two-Way Wi-Fi QR Transfer (`PC ⇄ Phone`)** | Send multi-file batches (`PC → Phone`) or stream original-quality uploads (`Phone → PC`, up to `8 GB` per file) directly from any Android or iOS browser over local Wi-Fi—**zero mobile data usage, zero cloud upload, and zero extra phone apps**. |
+| **Two-Way Drag-and-Drop & Copy File (`Ctrl+C`)** | Drop URLs or `.torrent` files into Arus! to start downloading, drag completed rows straight **out of the table** into WhatsApp Desktop, Telegram, Discord, Explorer, Premiere, or CapCut, or press `Ctrl+C` to copy the actual file onto the Windows Clipboard. |
+| **Single & Multi-Link Clipboard Detection** | Subtle corner toast detects both individual download/video links and multi-line URL lists copied at once, offering 1-click batch queueing without breaking your workflow. |
+| **Smart Password & Split Archive Extractor** | Extracts `.zip` (including native WinZip `AES-256` & ZipCrypto), `.rar`, `.7z`, and `.tar.gz` archives—automatically waiting for all multi-part volumes (`.part1.rar`, `.7z.001`, `.zip.001`) to finish before extracting, with optional DPAPI-encrypted saved password auto-retry. |
+| **Smart Moved-File Tracker (NTFS File ID)** | Stamps completed downloads with their 64-bit Windows NTFS File ID (`OpenFileById`) so moving or renaming files in File Explorer automatically relinks them in `< 1 ms` instead of marking them missing, paired with cross-volume `.aruspart` relocation on low disk space. |
+| **Unified Batch Progress & Repo Grabber (`Ctrl+G`)** | Multi-slide carousels and grouped downloads run inside a single consolidated progress window with combined speed charts, while **Grab Page (`Ctrl+G`)** batch-scans webpages, **MEGA.nz** folders, **GitHub Releases**, **Hugging Face** repos, and **Archive.org** items. |
 | **Smart Folder Rules, Scheduler & Backup** | Route save locations automatically by domain or file extension, schedule off-peak queue start/stop times, trigger automatic PC *Sleep*/*Shutdown* when finished, and export/import full JSON backups. |
 
 ### 4. Cross-Browser Extensions, Security & Integrity
 
 | Capability | Description |
 |---|---|
-| **Official Chrome & Firefox Extensions (MV3)** | Available on the **[Chrome Web Store](https://chromewebstore.google.com/detail/mdidagnhjbilkgbafhchnghoflbakfmk)** (Chrome, Edge, Brave, Opera, Vivaldi) and **[Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/arus-download-manager/)** (Firefox, Zen Browser, Floorp, Waterfox, LibreWolf) — featuring smart file interception, floating video & mixed-carousel pills, and right-click high-res image extraction through transparent page overlays. |
-| **Windows Defender Auto-Scan** | Automatically scans completed downloads using the local **Windows Defender** engine (including archive contents) and applies standard NTFS *Mark-of-the-Web* (`Zone.Identifier`) attributes. |
+| **Official Chrome & Firefox Extensions (MV3)** | Available on the **[Chrome Web Store](https://chromewebstore.google.com/detail/mdidagnhjbilkgbafhchnghoflbakfmk)** (Chrome, Edge, Brave, Opera, Vivaldi) and **[Mozilla Add-ons](https://addons.mozilla.org/firefox/addon/arus-download-manager/)** (Firefox, Zen Browser, Floorp, Waterfox, LibreWolf) — featuring smart file interception, floating video, Story & mixed-carousel pills, and right-click high-res image extraction through transparent page overlays. |
+| **Fake HTML Guard & Defender Auto-Scan** | Inspects incoming binary streams to block disguised HTML login/quota/error pages before saving corrupt `.zip`/`.exe`/`.pdf`/`.mp4` files, scans completed downloads via local **Windows Defender**, and applies standard NTFS *Mark-of-the-Web* (`Zone.Identifier`) attributes. |
 | **Checksum Verifier & Verified Auto-Updater** | Built-in `SHA-256` and `MD5` hash verification, plus an in-app updater that enforces cryptographic `SHA-256` integrity checks before launching any update package. |
 
 ---
@@ -98,7 +103,7 @@ Supports crisp **Light** and **Dark** themes, built-in **English** and **Indones
 
 - **Isolated Local Loopback Bridge:** Communication between the browser extension (`chrome-extension://` and `moz-extension://`) and the desktop app runs strictly over local loopback (`127.0.0.1`), validating extension origins and rejecting external webpage requests (*anti-CSRF & anti-DNS rebinding*).
 - **Zero Telemetry & Zero Ads:** Everything runs locally on your machine—no analytics, no download history tracking, no ads, and no third-party relay servers.
-- **Encrypted Local Credentials:** Sensitive configuration values such as proxy passwords are encrypted at rest using the *Windows Data Protection API (DPAPI)* bound to your active Windows user account.
+- **Encrypted Local Credentials:** Sensitive configuration values such as proxy credentials and optional saved archive passwords are encrypted at rest using the *Windows Data Protection API (DPAPI)* bound to your active Windows user account.
 
 ---
 
